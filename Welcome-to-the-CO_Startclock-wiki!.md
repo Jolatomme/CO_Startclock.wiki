@@ -35,7 +35,10 @@ deviation is minimal.
 
 ### Software platform
 Micropython](https://micropython.org) is used for stake of simplicity and rapid prototyping.
-The nucleo_flash represent
+The [nucleo_flash](https://github.com/Jolatomme/CO_Startclock/tree/main/nucleo_flash) is the content
+to be uploaded in micro-controller flash. This can be done using:
+- (ampy)[https://pypi.org/project/adafruit-ampy]
+- (rshell)[https://github.com/dhylands/rshell]
 
 ### Micro controller platform
 Popular STM32 platform is used. Boards are affordable and easy to use especially the
