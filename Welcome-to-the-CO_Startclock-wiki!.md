@@ -35,6 +35,7 @@ deviation is minimal.
 
 ### Software platform
 [[images/micropython_logo.jpg]]
+![text](wiki/images/micropython_logo.jpg)
 [Micropython](https://micropython.org) is used for stake of simplicity and rapid prototyping.
 The [nucleo_flash](https://github.com/Jolatomme/CO_Startclock/tree/main/nucleo_flash) is the content
 to be uploaded in micro-controller flash. This can be done using:
