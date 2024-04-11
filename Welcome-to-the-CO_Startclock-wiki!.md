@@ -47,6 +47,6 @@ to be uploaded in micro-controller flash. This can be done using:
 <img src="https://github.com/Jolatomme/CO_Startclock/wiki/images/STM32-cortex.jpg" width="128">
 
 
-Popular STM32 platform is used. Boards are affordable and easy to use
-especially the [nucleo platform](https://www.st.com/en/evaluation-tools/stm32-nucleo-boards.html).
+Popular [STM32](https://www.st.com/en/microcontrollers-microprocessors/stm32-32-bit-arm-cortex-mcus.html) platform is used. Boards are affordable
+and easy to use especially the [nucleo platform](https://www.st.com/en/evaluation-tools/stm32-nucleo-boards.html).
 
