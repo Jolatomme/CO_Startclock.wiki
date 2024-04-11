@@ -28,9 +28,11 @@ to use are available on the web.
 
 DCF77 signal reception is not always guaranteed as signal quality may be
 affected by various factors. To guarantee the best operation, it is mandatory
-to synchronize the microcontroller RTC with the DCF77 signal. When successful
-reception is achieved, microcontroller RTC is synchronized.If DCF frame
-reception fails, the time is still managed by the RTC. Doing this way,RTC clock
+to synchronize the micro-controller Real Time Clock (RTC) with the DCF77 signal.
+When successful reception is achieved, micro-controller RTC is synchronized.If DCF frame
+reception fails, the time is still managed by the RTC. Doing this way, RTC clock
 deviation is minimal.
 
-### Microcontroller platform
+## Micro controller platform
+Popular STM32 platform is used. boards are affordable and easy to use especially the
+(nucleo platform)[https://www.st.com/en/evaluation-tools/stm32-nucleo-boards.html].
