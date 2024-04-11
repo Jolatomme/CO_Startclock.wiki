@@ -34,8 +34,7 @@ reception fails, the time is still managed by the RTC. Doing this way, RTC clock
 deviation is minimal.
 
 ### Software platform
-[[images/Micropython-logo.svg]]
-<img src="/images/Micropython-logo.svg" width="48">
+<img src="https://github.com/Jolatomme/CO_Startclock/wiki/images/Micropython-logo.svg" width="128">
 [Micropython](https://micropython.org) is used for stake of simplicity and rapid prototyping.
 The [nucleo_flash](https://github.com/Jolatomme/CO_Startclock/tree/main/nucleo_flash) is the content
 to be uploaded in micro-controller flash. This can be done using:
