@@ -1,4 +1,3 @@
-Welcome to the CO_Startclock wiki!
 Equity in sport is really a key point during the competition. In Orienteering
 competition, equity is not guaranteed. Start time is different for every
 category and for every racer in the category. The race start for a competitor
