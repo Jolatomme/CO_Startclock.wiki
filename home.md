@@ -19,7 +19,6 @@ clocks at the PTB in Braunschweig. The DCF77 time signal is used for the
 dissemination of the German national legal time to the public. More here on
 [Wikipedia](https://en.wikipedia.org/wiki/DCF77).
 
-### DCF77 receiver
 
 Receivers are quite common, low cost and easy to operate. Some libraries ready
 to use are available on the web.
@@ -50,3 +49,33 @@ to be uploaded in micro-controller flash. This can be done using:
 Popular [STM32](https://www.st.com/en/microcontrollers-microprocessors/stm32-32-bit-arm-cortex-mcus.html) platform is used. Boards are affordable
 and easy to use especially the [nucleo platform](https://www.st.com/en/evaluation-tools/stm32-nucleo-boards.html).
 
+As of 1.22.2 python version, the following Nucleo boards are supported:
+* NUCLEO_F091RC
+* NUCLEO_F401RE
+* NUCLEO_F411RE
+* NUCLEO_F412ZG
+* NUCLEO_F413ZH
+* NUCLEO_F429ZI
+* NUCLEO_F439ZI
+* NUCLEO_F446RE
+* NUCLEO_F722ZE
+* NUCLEO_F746ZG
+* NUCLEO_F756ZG
+* NUCLEO_F767ZI
+* NUCLEO_G0B1RE
+* NUCLEO_G474RE
+* NUCLEO_H563ZI
+* NUCLEO_H723ZG
+* NUCLEO_H743ZI
+* NUCLEO_L073RZ
+* NUCLEO_L152RE
+* NUCLEO_L432KC
+* NUCLEO_L452RE
+* NUCLEO_L476RG
+* NUCLEO_L4A6ZG
+* NUCLEO_WB55
+* NUCLEO_WL55
+
+### DCF77 receiver
+
+### DOT Matrix display
