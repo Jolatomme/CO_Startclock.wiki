@@ -49,7 +49,7 @@ to be uploaded in micro-controller flash. This can be done using:
 Popular [STM32](https://www.st.com/en/microcontrollers-microprocessors/stm32-32-bit-arm-cortex-mcus.html) platform is used. Boards are affordable
 and easy to use especially the [nucleo platform](https://www.st.com/en/evaluation-tools/stm32-nucleo-boards.html).
 
-As of 1.22.2 python version, the following Nucleo boards are supported:
+As of micropython version 1.22.2, the following Nucleo boards are supported:
 * NUCLEO_F091RC
 * NUCLEO_F401RE
 * NUCLEO_F411RE
