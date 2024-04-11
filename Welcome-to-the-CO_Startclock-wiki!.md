@@ -33,7 +33,7 @@ When successful reception is achieved, micro-controller RTC is synchronized.If D
 reception fails, the time is still managed by the RTC. Doing this way, RTC clock
 deviation is minimal.
 
-## Micro controller platform
-Popular STM32 platform is used. boards are affordable and easy to use especially the
+### Micro controller platform
+Popular STM32 platform is used. Boards are affordable and easy to use especially the
 [nucleo platform](https://www.st.com/en/evaluation-tools/stm32-nucleo-boards.html).
-[Micropython]  
+[Micropython](https://micropython.org) is used for stake of simplicity and rapid prototyping.
