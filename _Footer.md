@@ -1,1 +1,1 @@
-CO Start Clock Footer
+CO Start Clock
