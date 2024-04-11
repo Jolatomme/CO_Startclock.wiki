@@ -23,3 +23,14 @@ dissemination of the German national legal time to the public. More here on
 
 Receivers are quite common, low cost and easy to operate. Some libraries ready
 to use are available on the web.
+
+## Clock realization
+
+DCF77 signal reception is not always guaranteed as signal quality may be
+affected by various factors. To guarantee the best operation, it is mandatory
+to synchronize the microcontroller RTC with the DCF77 signal. When successful
+reception is achieved, microcontroller RTC is synchronized.If DCF frame
+reception fails, the time is still managed by the RTC. Doing this way,RTC clock
+deviation is minimal.
+
+### Microcontroller platform
