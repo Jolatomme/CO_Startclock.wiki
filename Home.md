@@ -1,12 +1,10 @@
-Equity in sport is really a key point during the competition. In Orienteering
-competition, equity is not guaranteed. Start time is different for every
-category and for every racer in the category. The race start for a competitor
-is managed through a start clock, which has no synchronization with the race
-finish clock, managed by a punching system. As we all know, two clocks which
-are not synchronized will deviate from each other and will introduce
-uncertainty on the effective race time. The proposed project is trying to
-correct this problem by keeping the start clock to the absolute time delivered
-by the DCF77 signal.
+One of the major challenges when organizing an orienteering race is to determine the classification of participants. This must be done by category and based on a simple criterion: the time taken to to complete the course. The person who takes the least time in his or her category, by punching all the
+controm ppoints in order is ranked first. On the face of it, the concept may seem simple, but in the field it can be very complicated to determine who has won the race. The timing has to be perfect. This means that the various clocks at the start, finish and call are synchronized. Two clocks based on two different quartz crystals vary. This difference can be significant and perceptible over the duration of a race. For example, it may be impossible to discriminate between two competitors who finish within 5 seconds of each other. The synchronization of clocks on a common time base is essential.
+However, clocks cannot always communicate with each other (distance, terrain, etc.). So we need to find another signal that will ensure the synchronization. Two solutions are possible:
+- GPS (Global Positioning System) signal
+- DCF77 signal
+
+While the GPS signal may not be available (white zone), particularly in mountainous areas, the DCF77 signal is available everywhere. Low frequency by nature (77.5 Khz), it reflects off the different layers of the atmosphere, so it can be picked up anywhere.
 
 ## DCF77
 
