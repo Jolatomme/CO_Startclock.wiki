@@ -54,13 +54,15 @@ The DCF77 time signal consists of a highly stable carrier frequency of 77.5 kHz,
 
 ![DCF77 signal](https://github.com/Jolatomme/CO_Startclock/wiki/images/signal-dcf77.gif)
 
-*DCF SIGNAL*
+*DCF SIGNAL DETAIL*
 
 The carrier wave is modulated by pulses at a rate of one per second. These pulses result in a 25% decrease in the amplitude of the received signal. The pulse duration determines the level of the received bit. A 100 ms pulse represents a 0 bit while a 200 ms pulse represents a 1 bit.
 
 Time information is transmitted in one-minute frame. Each frame is divided into 60 seconds, each beginning with the pulse edge. It should be noted that, for the 59ᵉ second, there is no pulse to enable the decoder to identify the start of a frame. Thus, the next pulse determines the start of the next frame. Any pulse absence greater than 999 ms must therefore be considered as the start of a new frame.
 
 Three times an hour, during minutes 19, 39 and 59 (each time during seconds 20 to 32), the “DCF77” signal is transmitted twice in Morse code, at a frequency of 250 Hz (carrier amplitude reduction from 85% to 100%), but does not interfere with the reception of the time signal. This Morse signal is usually filtered by the receiver, and is not found on the logic signal.
+
+## Decoding time signal
 
 # Clock realization
 
