@@ -33,15 +33,24 @@ the atomic clock at the INSTITUT PHYSIQUE ET
 DE MÉTROLOGIE DE BRUNSWICK. This clock
 is highly accurate, with a theoretical deviation of ±1
 second per 1 million years.
+
 Thanks to its central location in Europe, its power
 power of 50 kW, as well as its high radiated power (30 kW), the information from this transmitter
 can be properly received within a radius of
 2,000 km (i.e. a large part of Europe
 Europe, and even to the far north of Africa).
+
+![DCF77 signal range](https://github.com/Jolatomme/CO_Startclock/wiki/images/dcf77_timezones.png "SIGNAL")
+
+
 The carrier frequency is a very stable 77.5 kHz
 (hence the name DCF77). The slight fluctuations in this frequency are mainly due to the propagation of large waves in the atmosphere. Its relative deviation
 from the 77.5 kHz frequency is, on average over 100 days, less than 2.10E-13. As a result, it can be used to synchronize oscillators requiring high precision.
+
+
 In the event of maintenance or malfunction, a spare transmitter is put into operation. Occasionally, however time signals may cease to be transmitted, particularly during thunderstorms, for what is usually a very short time. **It is therefore necessary for the radio-controlled clock to have its own internal internal clock**.
+
+## Time signal
 
 # Clock realization
 
@@ -53,7 +62,7 @@ reception fails, the time is still managed by the RTC. Doing this way, RTC clock
 deviation is minimal.
 
 ## Software platform
-<img src="https://github.com/Jolatomme/CO_Startclock/wiki/images/Micropython-logo.svg" width="128">
+<img src="https://github.com/Jolatomme/CO_Startclock/wiki/images/vector-logo-3.png" width="128">
 
 
 [Micropython](https://micropython.org) is used for stake of simplicity and rapid prototyping.
