@@ -29,10 +29,7 @@ The DCF77 time signal transmitter is located in
 Germany, in Mainflingen (near Frankfurt), more precisely
 at latitude 50.02° North, longitude 9.00° East.
 East longitude. Time information is provided by
-the atomic clock at the INSTITUT PHYSIQUE ET
-DE MÉTROLOGIE DE BRUNSWICK. This clock
-is highly accurate, with a theoretical deviation of ±1
-second per 1 million years.
+the atomic clock at the BRUNSWICK INSTITUTE of PHYSICS and METROLOGY. This clock is highly accurate, with a theoretical deviation of ±1 second per 1 million years.
 
 Thanks to its central location in Europe, its power
 power of 50 kW, as well as its high radiated power (30 kW), the information from this transmitter
@@ -40,7 +37,9 @@ can be properly received within a radius of
 2,000 km (i.e. a large part of Europe
 Europe, and even to the far north of Africa).
 
-![DCF77 signal range](https://github.com/Jolatomme/CO_Startclock/wiki/images/dcf77_timezones.png "SIGNAL")
+![DCF77 signal range](https://github.com/Jolatomme/CO_Startclock/wiki/images/dcf77_timezones.png)
+
+*DCF SIGNAL MAP*
 
 
 The carrier frequency is a very stable 77.5 kHz
@@ -51,6 +50,17 @@ from the 77.5 kHz frequency is, on average over 100 days, less than 2.10E-13. As
 In the event of maintenance or malfunction, a spare transmitter is put into operation. Occasionally, however time signals may cease to be transmitted, particularly during thunderstorms, for what is usually a very short time. **It is therefore necessary for the radio-controlled clock to have its own internal internal clock**.
 
 ## Time signal
+The DCF77 time signal consists of a highly stable carrier frequency of 77.5 kHz, amplitude-modulated by BCD (Binary Coded Decimal) time signals.
+
+![DCF77 signal](https://github.com/Jolatomme/CO_Startclock/wiki/images/signal-dcf77.gif)
+
+*DCF SIGNAL*
+
+The carrier wave is modulated by pulses at a rate of one per second. These pulses result in a 25% decrease in the amplitude of the received signal. The pulse duration determines the level of the received bit. A 100 ms pulse represents a 0 bit while a 200 ms pulse represents a 1 bit.
+
+Time information is transmitted in one-minute frame. Each frame is divided into 60 seconds, each beginning with the pulse edge. It should be noted that, for the 59ᵉ second, there is no pulse to enable the decoder to identify the start of a frame. Thus, the next pulse determines the start of the next frame. Any pulse absence greater than 999 ms must therefore be considered as the start of a new frame.
+
+Three times an hour, during minutes 19, 39 and 59 (each time during seconds 20 to 32), the “DCF77” signal is transmitted twice in Morse code, at a frequency of 250 Hz (carrier amplitude reduction from 85% to 100%), but does not interfere with the reception of the time signal. This Morse signal is usually filtered by the receiver, and is not found on the logic signal.
 
 # Clock realization
 
