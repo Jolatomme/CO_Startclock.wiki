@@ -1,4 +1,4 @@
-Welcome to the CO StartClock Wiki!
+**Welcome to the CO StartClock Wiki!**
 
 One of the major challenges when organizing an orienteering race is to determine the classification of participants. This must be done by category and based on a simple criterion: the time taken to to complete the course. The person who takes the least time in his or her category, by punching all the
 controm ppoints in order is ranked first. On the face of it, the concept may seem simple, but in the field it can be very complicated to determine who has won the race. The timing has to be perfect. This means that the various clocks at the start, finish and call are synchronized. Two clocks based on two different quartz crystals vary. This difference can be significant and perceptible over the duration of a race. For example, it may be impossible to discriminate between two competitors who finish within 5 seconds of each other. The synchronization of clocks on a common time base is essential.
@@ -19,14 +19,29 @@ clocks at the PTB in Braunschweig. The DCF77 time signal is used for the
 dissemination of the German national legal time to the public. More here on
 [Wikipedia](https://en.wikipedia.org/wiki/DCF77).
 
-
-Source : https://www.aurel32.net/elec/dcf77.php
-
 DCF77 time signal reception is the only way in Europe to obtain accurate time, reliably, with a simple, inexpensive receiver.
 (Receiving time signals from a GPS satellite is more difficult to implement).
 You can receive the time, date and day of the week. Changeover between summer and winter time.
 
+
 ## DCF77 emitter
+The DCF77 time signal transmitter is located in
+Germany, in Mainflingen (near Frankfurt), more precisely
+at latitude 50.02° North, longitude 9.00° East.
+East longitude. Time information is provided by
+the atomic clock at the INSTITUT PHYSIQUE ET
+DE MÉTROLOGIE DE BRUNSWICK. This clock
+is highly accurate, with a theoretical deviation of ±1
+second per 1 million years.
+Thanks to its central location in Europe, its power
+power of 50 kW, as well as its high radiated power (30 kW), the information from this transmitter
+can be properly received within a radius of
+2,000 km (i.e. a large part of Europe
+Europe, and even to the far north of Africa).
+The carrier frequency is a very stable 77.5 kHz
+(hence the name DCF77). The slight fluctuations in this frequency are mainly due to the propagation of large waves in the atmosphere. Its relative deviation
+from the 77.5 kHz frequency is, on average over 100 days, less than 2.10E-13. As a result, it can be used to synchronize oscillators requiring high precision.
+In the event of maintenance or malfunction, a spare transmitter is put into operation. Occasionally, however time signals may cease to be transmitted, particularly during thunderstorms, for what is usually a very short time. **It is therefore necessary for the radio-controlled clock to have its own internal internal clock**.
 
 # Clock realization
 
