@@ -20,8 +20,13 @@ dissemination of the German national legal time to the public. More here on
 [Wikipedia](https://en.wikipedia.org/wiki/DCF77).
 
 
-Receivers are quite common, low cost and easy to operate. Some libraries ready
-to use are available on the web.
+Source : https://www.aurel32.net/elec/dcf77.php
+
+DCF77 time signal reception is the only way in Europe to obtain accurate time, reliably, with a simple, inexpensive receiver.
+(Receiving time signals from a GPS satellite is more difficult to implement).
+You can receive the time, date and day of the week. Changeover between summer and winter time.
+
+## DCF77 emitter
 
 # Clock realization
 
