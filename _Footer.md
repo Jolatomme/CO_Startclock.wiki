@@ -1,1 +1,1 @@
-CO Start Clock
+[CO Start Clock](https://github.com/Jolatomme/CO_Startclock) — MIT License
